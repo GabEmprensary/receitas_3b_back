@@ -1,8 +1,8 @@
-para clonar um repositório: git clone (coloque link)
+Para clonar um repositório:
+git clone (COLOQUE O LINK DO GITHUB)
 
-abrir pasta do repositório
-file > open folder > selecione a pasta do repositório
-
+Abrir a pasta do repositório:
+File > Open Folder > (SELECIONE A PASTA DO REPOSITÓRIO)
 
 Criar um arquivo chamado server.js
 
@@ -21,7 +21,17 @@ Dentro do arquivo package.json:
 dentro de scripts:
 "start": "node --watch server.js"
 
-instalar as dependencias
+Instalar as dependencias:
 npm i fastify
 
 npm i pg
+
+Para colocar no github:
+( LEMBRE-SE DE CRIAR O .gitignore e colocar node_modules/ para que essa pasta não seja commitada )
+
+git add .
+
+git commit -m"mensagem do commit"
+
+git push
+
