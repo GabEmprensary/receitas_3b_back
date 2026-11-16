@@ -1,3 +1,58 @@
-###
+### LISTAR usuários
 
-GET https://localhost:3000/usuarios
+GET http://localhost:3000/usuarios
+
+### CADASTRAR usuário
+
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+    "nome": "Gabriel Viana",
+    "senha": "12345",
+    "email": "gabriel.viana@gmail.com"
+}
+
+### CADASTRAR sem campo obrigatório (400)
+
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+    "nome": "Sem email"
+}
+
+### EDITAR usuário 1
+
+PUT http://localhost:3000/usuarios/1
+Content-Type: application/json
+
+{
+    "nome": "Gabriel V.",
+    "email": "gabriel@gmail.com",
+    "senha": "12345"
+}
+
+### EXCLUIR usuário 3
+
+DELETE http://localhost:3000/usuarios/3
+
+### LOGIN certo (200)
+
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+    "email": "gabriel@gmail.com",
+    "senha": "12345"
+}
+
+### LOGIN inválido (401)
+
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+    "email": "gabriel@gmail.com",
+    "senha": "errada"
+}
